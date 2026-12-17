@@ -1,0 +1,3 @@
+Baxtiyor
+StreamWriter va StreamReader bilan ishlash
+Fayl oxiriga yetganda ReadLine() nima qaytaradi?

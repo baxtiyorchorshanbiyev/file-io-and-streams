@@ -1,0 +1,2 @@
+Jami qator: 5
+ERROR qatorlari: 2
